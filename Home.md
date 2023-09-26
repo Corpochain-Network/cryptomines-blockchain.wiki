@@ -1,1 +1,3 @@
-Welcome to the cryptomines-blockchain wiki!
+Welcome to the Cryptomines Blockchain wiki!
+
+## Installation
