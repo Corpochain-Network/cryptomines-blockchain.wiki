@@ -1,0 +1,1 @@
+[Check Out](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ)
