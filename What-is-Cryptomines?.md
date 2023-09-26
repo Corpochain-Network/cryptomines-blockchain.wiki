@@ -1,1 +1,0 @@
-Cryptomines is a cryptocurrency and blockchain project created from Chia Blockchain, more about Chia at [https://docs.chia.net/introduction]
