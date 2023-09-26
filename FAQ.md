@@ -1,1 +1,1 @@
-[Check Out](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ)
+[Frequently Asked Questions](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ)
