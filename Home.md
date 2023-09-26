@@ -4,4 +4,6 @@ Welcome to the Cryptomines Blockchain wiki!
 <br>
 [Installation](https://github.com/Cryptomines-Network/cryptomines-blockchain/wiki/Installation)
 <br>
+[FAQ](https://github.com/Cryptomines-Network/cryptomines-blockchain/wiki/FAQ)
+<br>
 [Cryptomines Website](https://kopalniekrypto.pl/en)
